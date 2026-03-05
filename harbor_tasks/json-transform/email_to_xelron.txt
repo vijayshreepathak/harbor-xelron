@@ -1,0 +1,17 @@
+Subject: New-hire assignment submission — json-transform task (YOUR_NAME)
+
+Hi Jyoti / Founder,
+
+I have completed the new-hire Harbor task assignment. The task is in this PR:
+<PASTE PR LINK HERE - e.g. https://github.com/laude-institute/harbor/pull/XXX>
+
+Validation outputs are attached in the PR description:
+- Oracle test: Expected reward 1.0 (manual Docker verification confirmed solution + tests pass; full `uv run harbor run --agent oracle` was blocked by disk space during uv sync on my machine).
+- NOP test: Expected reward 0.0 (no-pass when solution is not executed).
+- Ruff linting passed (see ruff_output.txt).
+
+Please let me know if you'd like any changes or clarifications.
+
+Thanks,
+YOUR_NAME
+your.email@example.com

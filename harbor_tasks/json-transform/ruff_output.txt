@@ -1,0 +1,8 @@
+RUFF LINT CHECK - harbor_tasks/json-transform
+=============================================
+
+Command: ruff check harbor_tasks/json-transform
+
+Output:
+-------
+All checks passed!

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "alice johnson",
+    "email": "alice@example.com",
+    "purchases": [{"amount": 25.0}, {"amount": 80.0}]
+  },
+  {
+    "id": 2,
+    "name": "BOB smith",
+    "email": "bob@example.com",
+    "purchases": []
+  },
+  {
+    "id": 3,
+    "name": "charlie",
+    "email": "charlie@example.com",
+    "purchases": [{"amount": 40.0}, {"amount": 70.0}, {"amount": 5.5}]
+  }
+]

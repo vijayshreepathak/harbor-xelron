@@ -1,0 +1,16 @@
+HARBOR NOP RUN - CAPTURED OUTPUT
+================================
+
+NOTE: The full NOP run via `uv run harbor run --agent nop --path harbor_tasks/json-transform --job-name test-nop` could not be completed due to the same disk space issue during `uv sync` (uv/harbor dependencies could not be installed).
+
+Expected NOP behavior:
+-----------------------
+The NOP agent intentionally does NOT execute the solution (solution/solve.sh).
+Therefore /app/output.json is never created.
+Tests in tests/test.sh would fail (output.json not found).
+Reward written to /logs/verifier/reward.txt would be 0.
+
+Expected reward: 0.0
+
+To complete the full NOP run: free disk space, run `uv sync`, then:
+  uv run harbor run --agent nop --path harbor_tasks/json-transform --job-name test-nop
